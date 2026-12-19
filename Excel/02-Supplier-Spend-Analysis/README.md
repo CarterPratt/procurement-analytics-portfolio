@@ -2,31 +2,45 @@
 
 ## Project Overview
 
-This project uses Excel to analyze a fictional company's purchase order data and identify supplier spending patterns and potential supplier concentration risks.
+This project uses Microsoft Excel to analyze fictional purchasing data and identify supplier spending patterns and potential supplier concentration risks.
 
-The goal was to practice using Excel to perform basic procurement analysis and turn raw purchasing data into useful information for decision-making.
+The goal was to practice using Excel to perform procurement analysis and turn raw purchasing data into useful information for decision-making.
+
+## Dashboard & Workbook Preview
+
+### Supplier Spend Analysis
+
+![Supplier Spend Chart](screenshots/supplier-spend-chart.png)
+
+### Supplier Spend Summary and Purchase Order Lookup
+
+![Supplier Spend Summary and Lookup](screenshots/supplier-spend-summary-and-lookup.png)
+
+### Purchase Order Data
+
+![Purchase Order Table](screenshots/purchase-order-table.png)
 
 ## Procurement Questions
 
-* How much does the company spend with each supplier?
-* How many purchase orders does each supplier have?
-* What percentage of total spending goes to each supplier?
-* Which suppliers represent the greatest concentration of company spending?
-* How can purchase order information be quickly retrieved?
+- How much does the company spend with each supplier?
+- How many purchase orders does each supplier have?
+- What percentage of total spending goes to each supplier?
+- Which suppliers represent the greatest concentration of company spending?
+- How can purchase order information be quickly retrieved?
 
 ## Excel Skills Demonstrated
 
-* Excel Tables
-* `SUMIF`
-* `COUNTIF`
-* `IF`
-* `XLOOKUP`
-* Absolute cell references
-* Percentage calculations
-* Data validation/dropdown lists
-* Conditional formatting
-* Currency and percentage formatting
-* Charts and data visualization
+- Excel Tables
+- `SUMIF`
+- `COUNTIF`
+- `IF`
+- `XLOOKUP`
+- Absolute cell references
+- Percentage calculations
+- Data validation and dropdown lists
+- Conditional formatting
+- Currency and percentage formatting
+- Charts and data visualization
 
 ## Analysis Performed
 
@@ -50,9 +64,9 @@ Calculated each supplier's percentage of total company spending and classified c
 
 Created an interactive dropdown using data validation. Users can select a purchase order and automatically retrieve its:
 
-* Supplier
-* Item
-* Total Spend
+- Supplier
+- Item
+- Total Spend
 
 using `XLOOKUP`.
 
@@ -62,10 +76,10 @@ Evergreen Industrial represented the largest share of total supplier spending at
 
 However, spending was relatively distributed across the four suppliers, with no single supplier representing a majority of total spending.
 
-## Tools
+## Tools & Technologies
 
-* Microsoft Excel
-* GitHub
+- Microsoft Excel
+- GitHub
 
 ## Dataset
 
@@ -73,4 +87,4 @@ The purchasing data used in this project is fictional and was created for educat
 
 ## Project Purpose
 
-This is part of a series of Excel projects designed to demonstrate practical spreadsheet, data analysis, and procurement skills.
+This project is part of a series of Excel projects designed to demonstrate practical spreadsheet, data analysis, and procurement skills.

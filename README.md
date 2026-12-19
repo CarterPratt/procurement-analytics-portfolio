@@ -14,7 +14,7 @@ Interactive dashboards and analytics projects focused on procurement performance
 
 An introductory procurement analytics dashboard built using simulated SAP procurement data.
 
-Demonstrates purchase order analysis, procurement KPIs, and exception reporting.
+![Procurement Dashboard](Power%20BI/01-Procurement-Dashboard/screenshots/Screenshot%202026-12-19%20155237.png)
 
 **Key Metrics:**
 - Purchase Order Spend: $3,455
@@ -60,8 +60,6 @@ Practical Excel projects demonstrating data organization, procurement analysis, 
 ### 02 – Supplier Spend Analysis
 
 An Excel-based project analyzing purchase order data and supplier spending.
-
-Includes supplier spend summaries, lookup functions, and visual reporting.
 
 ![Purchase Order Table](Excel/02-Supplier-Spend-Analysis/screenshots/purchase-order-table.png)
 

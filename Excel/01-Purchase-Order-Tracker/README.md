@@ -1,16 +1,19 @@
-# Procurement Purchase Order Tracker
+# Purchase Order Tracker
 
-## Overview
+## Project Overview
 
-A beginner-level Excel project designed to practice fundamental spreadsheet skills in a procurement and supply chain context.
+A beginner-level Microsoft Excel project designed to practice fundamental spreadsheet skills in a procurement and supply chain context.
 
-The project uses a fictional set of purchase orders to organize purchasing data, calculate purchase order costs, and perform basic analysis.
+The workbook uses a fictional purchase order dataset to organize purchasing information, calculate order costs, and perform basic procurement analysis.
+
+## Dashboard Preview
+
+![Purchase Order Tracker](screenshots/purchase-order-tracker.png)
 
 ## Skills Demonstrated
 
 - Data organization and formatting
-- Excel formulas
-- Basic arithmetic calculations
+- Excel formulas and basic arithmetic
 - SUM and AVERAGE functions
 - COUNTIF function
 - Sorting and filtering
@@ -32,7 +35,7 @@ The dataset includes:
 - Total purchase order costs
 - Purchase order status
 
-## Tools
+## Tools & Technologies
 
 - Microsoft Excel
 
@@ -40,4 +43,6 @@ The dataset includes:
 
 Beginner
 
-This project is the first project in my procurement analytics portfolio and serves as a foundation for more advanced Excel projects involving supplier analysis, spend analysis, and procurement dashboards.
+## Project Purpose
+
+This project is the first step in my procurement analytics portfolio. It provides a foundation in Excel before moving into more advanced supplier analysis, spend analysis, and procurement dashboard projects.

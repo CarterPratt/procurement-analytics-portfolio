@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project analyzes supplier spending and purchasing activity using Excel. It demonstrates how procurement data can be organized, summarized, and reviewed to support supplier spend visibility and purchasing decisions.
+This project analyzes supplier spending and purchasing activity using Microsoft Excel. It demonstrates how procurement data can be organized, summarized, and reviewed to support supplier spend visibility and purchasing decisions.
 
 ## Workbook Preview
 
@@ -11,13 +11,16 @@ The Excel workbook includes purchasing data, supplier spend analysis, and summar
 ## Screenshots
 
 ### Purchase Order Table
+
 ![Purchase Order Table](screenshots/purchase-order-table.png)
 
-### Supplier Spend Summary
-![Supplier Spend Summary](screenshots/supplier-spend-summary.png)
+### Supplier Spend Chart
 
-### Lookup Analysis
-![Lookup Analysis](screenshots/lookup.png)
+![Supplier Spend Chart](screenshots/supplier-spend-chart.png)
+
+### Supplier Spend Summary and Lookup
+
+![Supplier Spend Summary and Lookup](screenshots/supplier-spend-summary-and-lookup.png)
 
 ## Tools Used
 

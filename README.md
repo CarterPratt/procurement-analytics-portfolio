@@ -1,40 +1,56 @@
 # Carter Pratt | Procurement & Supply Chain Analytics Portfolio
 
-Welcome to my portfolio! This repository showcases my hands-on learning and project work in procurement, supply chain management, data analysis, and business technology.
+Welcome to my portfolio! This repository showcases my hands-on projects in procurement, supply chain management, data analysis, and business technology.
 
-I'm pursuing a B.S. in Business Administration with a concentration in Supply Chain Management and building practical skills through independent projects and coursework.
+I'm pursuing a B.S. in Business Administration with a concentration in Supply Chain Management and developing practical skills through coursework and independent projects.
 
-## Featured Power BI Projects
+---
 
-### Inventory & Replenishment Analytics Dashboard
+## Power BI Projects
 
-An interactive Power BI dashboard focused on inventory monitoring, stock levels, and replenishment needs.
+### 1. Inventory & Replenishment Analytics Dashboard
+
+An interactive dashboard focused on inventory monitoring, stock levels, warehouse inventory, and replenishment needs.
+
+![Inventory Overview](https://raw.githubusercontent.com/CarterPratt/inventory-replenishment-analytics/main/screenshots/Inventory%20Overview.png)
 
 **Tools:** Power BI, Power Query, DAX
 
-[View Inventory Analytics Project](https://github.com/CarterPratt/inventory-replenishment-analytics)
+[View Full Inventory Analytics Project](https://github.com/CarterPratt/inventory-replenishment-analytics)
 
-### Procurement & Supplier Performance Dashboard
+### 2. Procurement & Supplier Performance Dashboard
 
-An interactive Power BI dashboard analyzing procurement activity and supplier performance.
+An interactive dashboard analyzing procurement activity and supplier performance.
+
+**Procurement Overview**
+
+![Procurement Overview](https://raw.githubusercontent.com/CarterPratt/procurement-supply-chain-powerbi/main/screenshots/procurement-overview.png)
+
+**Supplier Performance**
+
+![Supplier Performance](https://raw.githubusercontent.com/CarterPratt/procurement-supply-chain-powerbi/main/screenshots/supplier-performance.png)
 
 **Tools:** Power BI, data analysis, visualization
 
-[View Procurement Dashboard Project](https://github.com/CarterPratt/procurement-supply-chain-powerbi)
+[View Full Procurement Dashboard Project](https://github.com/CarterPratt/procurement-supply-chain-powerbi)
 
-## Other Projects
+---
 
-### Excel Projects
+## Excel Projects
 
 Hands-on Excel projects covering data cleaning, formatting, workbook design, analysis, and automation.
 
 [Explore Excel Learning Journey](https://github.com/CarterPratt/excel-Learning-Journey)
 
-### ERP & SAP Projects
+---
+
+## ERP & SAP Projects
 
 Practical ERP and SAP learning exercises focused on procurement processes and purchasing workflows.
 
 Explore the ERP-SAP folder in this repository.
+
+---
 
 ## Tools & Technologies
 
@@ -46,11 +62,15 @@ Explore the ERP-SAP folder in this repository.
 - Data analysis and visualization
 - Procurement and supply chain fundamentals
 
+---
+
 ## About This Portfolio
 
-This portfolio is a collection of projects developed through coursework, independent practice, and hands-on learning.
+This portfolio contains projects developed through coursework, independent practice, and hands-on learning.
 
-The goal is to demonstrate practical technical skills, analytical thinking, and an understanding of procurement and supply chain processes.
+My goal is to demonstrate practical technical skills, analytical thinking, and an understanding of procurement and supply chain processes.
+
+---
 
 ## Connect
 

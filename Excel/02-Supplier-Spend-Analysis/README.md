@@ -10,15 +10,15 @@ The goal was to practice using Excel to perform procurement analysis and turn ra
 
 ### Supplier Spend Analysis
 
-![Supplier Spend Chart](supplier-spend-chart.png)
+![Supplier Spend Chart](02-Supplier-Spend-Analysis/screenshots/supplier-spend-chart.png)
 
 ### Supplier Spend Summary and Purchase Order Lookup
 
-![Supplier Spend Summary and Lookup](supplier-spend-summary-and-lookup.png)
+![Supplier Spend Summary and Lookup](02-Supplier-Spend-Analysis/screenshots/supplier-spend-summary-and-lookup.png)
 
 ### Purchase Order Data
 
-![Purchase Order Table](purchase-order-table.png)
+![Purchase Order Table](02-Supplier-Spend-Analysis/screenshots/purchase-order-table.png)
 
 ## Procurement Questions
 

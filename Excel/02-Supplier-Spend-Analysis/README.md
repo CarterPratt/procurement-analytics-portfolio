@@ -6,19 +6,19 @@ This project uses Microsoft Excel to analyze fictional purchasing data and ident
 
 The goal was to practice using Excel to perform procurement analysis and turn raw purchasing data into useful information for decision-making.
 
-## Dashboard & Workbook Preview
+## Workbook Preview
 
 ### Supplier Spend Analysis
 
-![Supplier Spend Chart](screenshots/supplier-spend-chart.png)
+![Supplier Spend Chart](supplier-spend-chart.png)
 
 ### Supplier Spend Summary and Purchase Order Lookup
 
-![Supplier Spend Summary and Lookup](screenshots/supplier-spend-summary-and-lookup.png)
+![Supplier Spend Summary and Lookup](supplier-spend-summary-and-lookup.png)
 
 ### Purchase Order Data
 
-![Purchase Order Table](screenshots/purchase-order-table.png)
+![Purchase Order Table](purchase-order-table.png)
 
 ## Procurement Questions
 
